@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.hospimanagmenetapp">
+
+    <!-- LAB 1: Internet access (needed for APIs, harmless otherwise) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- LAB 2: Biometric authentication permission -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <application
+        android:allowBackup="true"
+        android:label="HospiManagmenetApp"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HospiManagmenetApp"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <!-- UI Activities -->
+
+        <activity
+            android:name="com.example.hospimanagmenetapp.ui.AdminLoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.hospimanagmenetapp.ui.AdminPortalActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.hospimanagmenetapp.ui.PatientRegistrationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.example.hospimanagmenetapp.ui.AppointmentActivity"
+            android:exported="false" />
+
+
+        <!-- MAIN ENTRY POINT (Launcher Activity) -->
+        <activity
+            android:name="com.example.hospimanagmenetapp.MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
